@@ -3,5 +3,6 @@
   "extends": [
     "config:best-practices",
     "schedule:earlyMondays"
-  ]
+  ],
+  "minimumReleaseAge": "2 days"
 }
