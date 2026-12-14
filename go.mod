@@ -7,7 +7,7 @@ require (
 	github.com/gjkamstra/operator-utils/v2 v2.0.1
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.45.0
-	k8s.io/api v0.37.3
+	k8s.io/api v0.37.4
 	k8s.io/apiextensions-apiserver v0.37.3
 	k8s.io/apimachinery v0.37.4
 	k8s.io/client-go v0.37.3
